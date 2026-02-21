@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Career Recommendations</title>
+<!-- Tailwind CSS v3 CDN with standard plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<style data-purpose="base-typography">
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0f172a;
+      color: #f1f5f9; /* Light grey/white for readability */
+    }
+  </style>
+<style>
+    body.light-mode {
+      background-color: #f8fafc;
+      color: #1e293b;
+    }
+    .light-mode header a img {
+      filter: invert(1) brightness(0.2);
+    }
+    .light-mode #theme-toggle {
+      color: #475569;
+    }
+    .light-mode #theme-toggle:hover {
+      color: #0f172a;
+    }
+    .light-mode h1 {
+      color: #0f172a !important;
+    }
+    .light-mode [data-purpose='assessment-summary'] {
+      color: #475569 !important;
+    }
+    .light-mode .font-semibold.text-white {
+      color: #0f172a !important;
+    }
+    .light-mode .text-slate-400 {
+      color: #64748b !important;
+    }
+  
+    .light-mode #home-link {
+      color: #475569;
+    }
+    .light-mode #home-link:hover {
+      color: #0f172a;
+    }</style></head>
+<body class="min-h-screen flex p-8 md:p-16 flex-col transition-colors duration-300"><header class="w-full flex justify-between items-center p-6 md:px-16">
+
+<!-- Navigation Header -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<!-- Logo -->
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 bg-primary rounded-lg shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-white text-2xl"></span>
+</div>
+<h1 class="text-2xl font-black tracking-tight text-slate-900 dark:text-white">SkillSync</h1>
+</div>
+<div class="flex items-center gap-4">
+<a class="px-4 py-2 text-slate-300 hover:text-white transition-colors font-medium" href="index1.html" id="home-link">Home</a>
+<!-- Actions -->
+<div class="flex items-center gap-4">
+<button aria-label="Toggle theme" class="p-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors flex items-center justify-center" id="theme-toggle">
+<!-- Moon Icon (shown in light mode) -->
+<svg class="size-6 block dark:hidden" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+<!-- Sun Icon (shown in dark mode) -->
+<svg class="size-6 hidden dark:block text-yellow-400" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707m12.728 12.728L12 17a5 5 0 110-10 5 5 0 010 10z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+</div>
+</header>
+<!-- BEGIN: CareerRecommendationsContent -->
+<main class="max-w-2xl w-full text-center mt-auto mb-auto mx-auto" data-purpose="career-recommendations-display">
+<!-- Page Title -->
+<h1 class="text-2xl md:text-3xl font-semibold mb-8 text-white">
+      Career Recommendations
+    </h1>
+<!-- Summary Statement -->
+<p class="text-lg text-slate-300 mb-10 leading-relaxed" data-purpose="assessment-summary">
+      Based on your assessment, here are your top career matches:
+    </p>
+<!-- Recommendations List -->
+<div class="space-y-8 text-left inline-block" data-purpose="results-list">
+<!-- Match 1 -->
+<div class="career-item" data-purpose="recommendation-1">
+<p class="text-lg">
+<span class="font-semibold text-white">1. Senior Full Stack Architect (98% Match)</span>
+<span class="text-slate-400">— Your expertise in system design and React aligns perfectly with current market demands.</span>
+</p>
+</div>
+<!-- Match 2 -->
+<div class="career-item" data-purpose="recommendation-2">
+<p class="text-lg">
+<span class="font-semibold text-white">2. UX Research &amp; Design Lead (95% Match)</span>
+<span class="text-slate-400">— Your analytical skills and visual intuition make you a perfect fit for high-end product design.</span>
+</p>
+</div>
+<!-- Match 3 -->
+<div class="career-item" data-purpose="recommendation-3">
+<p class="text-lg">
+<span class="font-semibold text-white">3. Data Scientist (84% Match)</span>
+<span class="text-slate-400">— Your strong background in mathematical logic and problem-solving is a great asset for AI and ML roles.</span>
+</p>
+</div>
+</div><div class="mt-12 flex justify-center w-full">
+    <a href="careerform1.html">
+<button class="px-8 py-3 bg-blue-600 hover:bg-blue-500 text-white font-semibold rounded-lg transition-all active:scale-95 shadow-[0_0_20px_rgba(59,130,246,0.5)] border-none" data-purpose="retake-assessment-btn">
+    Re-take Assessment</button></a>
+
+</div>
+</main>
+<!-- END: CareerRecommendationsContent -->
+<script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+    const body = document.body;
+
+    const sunPath = "M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M15 12a3 3 0 11-6 0 3 3 0 016 0z";
+    const moonPath = "M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z";
+
+    themeToggle.addEventListener('click', () => {
+      body.classList.toggle('light-mode');
+      const isLight = body.classList.contains('light-mode');
+      
+      themeIcon.innerHTML = `<path d="${isLight ? moonPath : sunPath}" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>`;
+    });
+  </script> 
+</body></html>
